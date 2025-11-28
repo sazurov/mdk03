@@ -1,0 +1,449 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:2:1-19:12
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:2:1-19:12
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:2:1-19:12
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:2:1-19:12
+MERGED from [:shared] /home/olympian/StudioProjects/mdk03/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-androidx-compose:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/ead723ce35ae1bbc4336d5b15755f1ab/transformed/koin-androidx-compose-4.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/390b70c8593d712e5a98e6e47ba2cb51/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-compose-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/183d855dc6a9029e5662e8ebc272202f/transformed/koin-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/35673bc82319e059f26a11841a4a0679/transformed/koin-android-4.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/75bfd4881596a999af4f0a0fae7a0fe3/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/3d8be4c4750f90b1007c509d2c35cc1e/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.8.8] /home/olympian/.gradle/caches/9.0.0/transforms/f07c38dce7080a59dac4b038edc2366e/transformed/fragment-1.8.8/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.8] /home/olympian/.gradle/caches/9.0.0/transforms/6852d51ab44eadc16263f68747ba7013/transformed/fragment-ktx-1.8.8/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/77bcc5ce8d9ea08a81eebfed9b8c51d4/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/30be803b3ab2ea50e31765ce930b1398/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/6b75fc858bf5f79a359bb930bd3e1adf/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/e318d3274a22c0c53e7651ba44f932eb/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.accompanist:accompanist-systemuicontroller:0.36.0] /home/olympian/.gradle/caches/9.0.0/transforms/59143f230e9475b1c9f601978425466e/transformed/accompanist-systemuicontroller-0.36.0/AndroidManifest.xml:17:1-23:12
+MERGED from [io.github.koalaplot:koalaplot-core-android:0.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/d299c1179b670a6f2c69c740f8e93483/transformed/koalaplot-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:2:1-16:12
+MERGED from [dev.chrisbanes.material3:material3-window-size-class-multiplatform-android:0.5.0] /home/olympian/.gradle/caches/9.0.0/transforms/ed8cb9ddcabf045ee327ad2fa7e66451/transformed/lib-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/olympian/.gradle/caches/9.0.0/transforms/b14a8a23d6f1046eab4bdd870d4283ea/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b3248855a1d43c6fecb35037bc2d6272/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/b97f8e594c778dacf665afd09ae30486/transformed/koin-core-viewmodel-release/AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/e9bcb59537f2edfa9425af306db5e174/transformed/ui-backhandler-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/4e15b985041aeaf3bfed7c6bf536b629/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/8988ab361d9550b94f8b006736421ff7/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/28b50785552def3e7de3b6ce8e625a8f/transformed/savedstate-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/2670c968daf3fa1fe38bbc591960e8ee/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/fbd6e7859a56ca6640fae9242e4b6237/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/298d35ab469dd4cd77d312ab5f0d6971/transformed/core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/2577c08ea3f59cab7a451c43282941cc/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/57d35f02ee23a55e270cb2277dfe44ab/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/5830a1edf66d5162d47a8b21a4684dd0/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/0505e31bff7983a362fee2e9bf2e98f3/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/efa7ac69ba6059c471c587fa254d5207/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/a6fb7f1e81ae62cb9c669242c791e40a/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/8649663d22e84ea072de76ae0658ea64/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/0254444f38bdc2745e34b506ee2ffa50/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b46ad5b480ff3be80ca87828b2f7dd62/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/0fbfb89936372f42a849983c47208e0b/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/3504551e65f7a810ff60ead532fdff4e/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/d35fc0028247b09544ed57e8c2974111/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/389374c06fcb39764387377f5a50048d/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/14cbe36a22b42c9efe66765d2f2127af/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/a2db89f01593f625f1704b44590bc891/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/olympian/.gradle/caches/9.0.0/transforms/4ffb077d03cc604742aee3d0e4e82ae8/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/fd7b13fd28cda5b6805641b7867712e4/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/67f038175a87f72ec42780b6be622643/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/936eed053fd65fba48a06c3aff0ec774/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/9bfd31faa253625aa1aa8d64db6f6926/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/13561df4b1a00331e3b136a1f3bee238/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/fb082f1dc9b81a885de7773ad636ca55/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/4d78884ad7de0430472a340fb03256d4/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/e651921a31166d935f0b045b43143861/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/4b8df7a695c357d37333580563a21fd5/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/04285f918bd86e5609019790b94864cd/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/c86ed0ebc1d987f189475e07780aa16b/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/0a04ab201d1f768266656d77453386c4/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/b51f83a013632d85c52ff9741a08758e/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/olympian/.gradle/caches/9.0.0/transforms/3f2fab821560309d42419c2af5193e1c/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/olympian/.gradle/caches/9.0.0/transforms/39347dfb115b8410d0d9f4d25c0e7bbc/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/364662fce9add790e0a910b153a46b39/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/1a3f7ed8d30a33a4d2513af27a5c47ef/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/54a4993486061341f209d6257d22a197/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [app.cash.sqldelight:android-driver:2.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/72bd2f348bcf35a09cdccb0f46991b61/transformed/android-driver-2.1.0-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b0a76db6c76d3f3e272eadde27ea7f39/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/ce71de452dff5b5a59dadec26879fec4/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/olympian/.gradle/caches/9.0.0/transforms/e7939935eba18dd187e1d8e0bdc76945/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/757e2b36c4a148437e5f9c62ea3cef84/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:17:1-35:12
+MERGED from [com.russhwolf:multiplatform-settings-coroutines-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/2ae240090a4d669f6412c4aef655f635/transformed/multiplatform-settings-coroutines-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [io.github.aakira:napier-android-debug:2.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/3778db7054ce0d960dfaf3643ce5e9d8/transformed/napier-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.1] /home/olympian/.gradle/caches/9.0.0/transforms/780a90277a6ee2b9b2fdde322afea52d/transformed/sqlite-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.1] /home/olympian/.gradle/caches/9.0.0/transforms/7c150006030d26c9e05754d9301cf09d/transformed/sqlite-framework-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/498eeeb85b28fb339c4c2ffd7d37fece/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/1a485c3731b0c9995c6c137555a1a06f/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/olympian/.gradle/caches/9.0.0/transforms/9071a04c8d4e1d656c3a40408f5dabc3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/10382f5ec9ce3bd3e31809b8fe1982a9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/eb91d59017eb4d2b07020937d4143f6b/transformed/core-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/5de0a7eb4332aae23fbfd15c7b4361d6/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.russhwolf:multiplatform-settings-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/b1062ae148f0f6bd06a674ab4a709d15/transformed/multiplatform-settings-debug/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:3:5-77
+	android:name
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:3:22-74
+application
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:4:5-18:19
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:4:5-18:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:23:5-33:19
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:23:5-33:19
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/olympian/.gradle/caches/9.0.0/transforms/9071a04c8d4e1d656c3a40408f5dabc3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/olympian/.gradle/caches/9.0.0/transforms/9071a04c8d4e1d656c3a40408f5dabc3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:8:9-43
+	android:allowBackup
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:6:9-36
+	android:theme
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:9:9-40
+	android:name
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:5:9-58
+activity#com.mdk.taskbloom.android.MainActivity
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:10:9-17:20
+	android:exported
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:12:13-36
+	android:name
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:11:13-66
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:13:13-16:29
+action#android.intent.action.MAIN
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:15:17-77
+	android:name
+		ADDED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml:15:27-74
+uses-sdk
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+MERGED from [:shared] /home/olympian/StudioProjects/mdk03/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared] /home/olympian/StudioProjects/mdk03/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-androidx-compose:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/ead723ce35ae1bbc4336d5b15755f1ab/transformed/koin-androidx-compose-4.1.0/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-androidx-compose:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/ead723ce35ae1bbc4336d5b15755f1ab/transformed/koin-androidx-compose-4.1.0/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/390b70c8593d712e5a98e6e47ba2cb51/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/390b70c8593d712e5a98e6e47ba2cb51/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/183d855dc6a9029e5662e8ebc272202f/transformed/koin-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/183d855dc6a9029e5662e8ebc272202f/transformed/koin-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/35673bc82319e059f26a11841a4a0679/transformed/koin-android-4.1.0/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/35673bc82319e059f26a11841a4a0679/transformed/koin-android-4.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/75bfd4881596a999af4f0a0fae7a0fe3/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/75bfd4881596a999af4f0a0fae7a0fe3/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/3d8be4c4750f90b1007c509d2c35cc1e/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/3d8be4c4750f90b1007c509d2c35cc1e/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.8] /home/olympian/.gradle/caches/9.0.0/transforms/f07c38dce7080a59dac4b038edc2366e/transformed/fragment-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.8] /home/olympian/.gradle/caches/9.0.0/transforms/f07c38dce7080a59dac4b038edc2366e/transformed/fragment-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.8] /home/olympian/.gradle/caches/9.0.0/transforms/6852d51ab44eadc16263f68747ba7013/transformed/fragment-ktx-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.8] /home/olympian/.gradle/caches/9.0.0/transforms/6852d51ab44eadc16263f68747ba7013/transformed/fragment-ktx-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/77bcc5ce8d9ea08a81eebfed9b8c51d4/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/77bcc5ce8d9ea08a81eebfed9b8c51d4/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/30be803b3ab2ea50e31765ce930b1398/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/30be803b3ab2ea50e31765ce930b1398/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/6b75fc858bf5f79a359bb930bd3e1adf/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/6b75fc858bf5f79a359bb930bd3e1adf/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/e318d3274a22c0c53e7651ba44f932eb/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/e318d3274a22c0c53e7651ba44f932eb/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.accompanist:accompanist-systemuicontroller:0.36.0] /home/olympian/.gradle/caches/9.0.0/transforms/59143f230e9475b1c9f601978425466e/transformed/accompanist-systemuicontroller-0.36.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-systemuicontroller:0.36.0] /home/olympian/.gradle/caches/9.0.0/transforms/59143f230e9475b1c9f601978425466e/transformed/accompanist-systemuicontroller-0.36.0/AndroidManifest.xml:21:5-44
+MERGED from [io.github.koalaplot:koalaplot-core-android:0.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/d299c1179b670a6f2c69c740f8e93483/transformed/koalaplot-core-release/AndroidManifest.xml:5:5-44
+MERGED from [io.github.koalaplot:koalaplot-core-android:0.9.0] /home/olympian/.gradle/caches/9.0.0/transforms/d299c1179b670a6f2c69c740f8e93483/transformed/koalaplot-core-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [dev.chrisbanes.material3:material3-window-size-class-multiplatform-android:0.5.0] /home/olympian/.gradle/caches/9.0.0/transforms/ed8cb9ddcabf045ee327ad2fa7e66451/transformed/lib-release/AndroidManifest.xml:5:5-44
+MERGED from [dev.chrisbanes.material3:material3-window-size-class-multiplatform-android:0.5.0] /home/olympian/.gradle/caches/9.0.0/transforms/ed8cb9ddcabf045ee327ad2fa7e66451/transformed/lib-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/olympian/.gradle/caches/9.0.0/transforms/b14a8a23d6f1046eab4bdd870d4283ea/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/olympian/.gradle/caches/9.0.0/transforms/b14a8a23d6f1046eab4bdd870d4283ea/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b3248855a1d43c6fecb35037bc2d6272/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b3248855a1d43c6fecb35037bc2d6272/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/b97f8e594c778dacf665afd09ae30486/transformed/koin-core-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/b97f8e594c778dacf665afd09ae30486/transformed/koin-core-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/e9bcb59537f2edfa9425af306db5e174/transformed/ui-backhandler-debug/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/e9bcb59537f2edfa9425af306db5e174/transformed/ui-backhandler-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/4e15b985041aeaf3bfed7c6bf536b629/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/4e15b985041aeaf3bfed7c6bf536b629/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/8988ab361d9550b94f8b006736421ff7/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/8988ab361d9550b94f8b006736421ff7/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/28b50785552def3e7de3b6ce8e625a8f/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/28b50785552def3e7de3b6ce8e625a8f/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/2670c968daf3fa1fe38bbc591960e8ee/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/2670c968daf3fa1fe38bbc591960e8ee/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/fbd6e7859a56ca6640fae9242e4b6237/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/fbd6e7859a56ca6640fae9242e4b6237/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/298d35ab469dd4cd77d312ab5f0d6971/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/298d35ab469dd4cd77d312ab5f0d6971/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/2577c08ea3f59cab7a451c43282941cc/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/2577c08ea3f59cab7a451c43282941cc/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/57d35f02ee23a55e270cb2277dfe44ab/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/57d35f02ee23a55e270cb2277dfe44ab/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/5830a1edf66d5162d47a8b21a4684dd0/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/5830a1edf66d5162d47a8b21a4684dd0/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/0505e31bff7983a362fee2e9bf2e98f3/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/0505e31bff7983a362fee2e9bf2e98f3/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/efa7ac69ba6059c471c587fa254d5207/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/efa7ac69ba6059c471c587fa254d5207/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/a6fb7f1e81ae62cb9c669242c791e40a/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/a6fb7f1e81ae62cb9c669242c791e40a/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/8649663d22e84ea072de76ae0658ea64/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/8649663d22e84ea072de76ae0658ea64/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/0254444f38bdc2745e34b506ee2ffa50/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/0254444f38bdc2745e34b506ee2ffa50/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b46ad5b480ff3be80ca87828b2f7dd62/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b46ad5b480ff3be80ca87828b2f7dd62/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/0fbfb89936372f42a849983c47208e0b/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/0fbfb89936372f42a849983c47208e0b/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/3504551e65f7a810ff60ead532fdff4e/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/3504551e65f7a810ff60ead532fdff4e/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/d35fc0028247b09544ed57e8c2974111/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/d35fc0028247b09544ed57e8c2974111/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/389374c06fcb39764387377f5a50048d/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/389374c06fcb39764387377f5a50048d/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/14cbe36a22b42c9efe66765d2f2127af/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/14cbe36a22b42c9efe66765d2f2127af/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/a2db89f01593f625f1704b44590bc891/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/a2db89f01593f625f1704b44590bc891/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/olympian/.gradle/caches/9.0.0/transforms/4ffb077d03cc604742aee3d0e4e82ae8/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/olympian/.gradle/caches/9.0.0/transforms/4ffb077d03cc604742aee3d0e4e82ae8/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/fd7b13fd28cda5b6805641b7867712e4/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/fd7b13fd28cda5b6805641b7867712e4/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/67f038175a87f72ec42780b6be622643/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/67f038175a87f72ec42780b6be622643/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/936eed053fd65fba48a06c3aff0ec774/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/936eed053fd65fba48a06c3aff0ec774/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/9bfd31faa253625aa1aa8d64db6f6926/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/9bfd31faa253625aa1aa8d64db6f6926/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/13561df4b1a00331e3b136a1f3bee238/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/13561df4b1a00331e3b136a1f3bee238/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/fb082f1dc9b81a885de7773ad636ca55/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/fb082f1dc9b81a885de7773ad636ca55/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/4d78884ad7de0430472a340fb03256d4/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/4d78884ad7de0430472a340fb03256d4/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/e651921a31166d935f0b045b43143861/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/e651921a31166d935f0b045b43143861/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/4b8df7a695c357d37333580563a21fd5/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/4b8df7a695c357d37333580563a21fd5/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/04285f918bd86e5609019790b94864cd/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/04285f918bd86e5609019790b94864cd/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/c86ed0ebc1d987f189475e07780aa16b/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/c86ed0ebc1d987f189475e07780aa16b/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/0a04ab201d1f768266656d77453386c4/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/0a04ab201d1f768266656d77453386c4/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/b51f83a013632d85c52ff9741a08758e/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/b51f83a013632d85c52ff9741a08758e/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/olympian/.gradle/caches/9.0.0/transforms/3f2fab821560309d42419c2af5193e1c/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/olympian/.gradle/caches/9.0.0/transforms/3f2fab821560309d42419c2af5193e1c/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/olympian/.gradle/caches/9.0.0/transforms/39347dfb115b8410d0d9f4d25c0e7bbc/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/olympian/.gradle/caches/9.0.0/transforms/39347dfb115b8410d0d9f4d25c0e7bbc/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/364662fce9add790e0a910b153a46b39/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/364662fce9add790e0a910b153a46b39/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/1a3f7ed8d30a33a4d2513af27a5c47ef/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/1a3f7ed8d30a33a4d2513af27a5c47ef/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/54a4993486061341f209d6257d22a197/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/olympian/.gradle/caches/9.0.0/transforms/54a4993486061341f209d6257d22a197/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [app.cash.sqldelight:android-driver:2.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/72bd2f348bcf35a09cdccb0f46991b61/transformed/android-driver-2.1.0-debug/AndroidManifest.xml:5:5-44
+MERGED from [app.cash.sqldelight:android-driver:2.1.0] /home/olympian/.gradle/caches/9.0.0/transforms/72bd2f348bcf35a09cdccb0f46991b61/transformed/android-driver-2.1.0-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b0a76db6c76d3f3e272eadde27ea7f39/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/b0a76db6c76d3f3e272eadde27ea7f39/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/ce71de452dff5b5a59dadec26879fec4/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/ce71de452dff5b5a59dadec26879fec4/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/olympian/.gradle/caches/9.0.0/transforms/e7939935eba18dd187e1d8e0bdc76945/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/olympian/.gradle/caches/9.0.0/transforms/e7939935eba18dd187e1d8e0bdc76945/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/757e2b36c4a148437e5f9c62ea3cef84/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/757e2b36c4a148437e5f9c62ea3cef84/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:21:5-44
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:21:5-44
+MERGED from [com.russhwolf:multiplatform-settings-coroutines-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/2ae240090a4d669f6412c4aef655f635/transformed/multiplatform-settings-coroutines-debug/AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-coroutines-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/2ae240090a4d669f6412c4aef655f635/transformed/multiplatform-settings-coroutines-debug/AndroidManifest.xml:5:5-44
+MERGED from [io.github.aakira:napier-android-debug:2.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/3778db7054ce0d960dfaf3643ce5e9d8/transformed/napier-debug/AndroidManifest.xml:5:5-44
+MERGED from [io.github.aakira:napier-android-debug:2.7.1] /home/olympian/.gradle/caches/9.0.0/transforms/3778db7054ce0d960dfaf3643ce5e9d8/transformed/napier-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.1] /home/olympian/.gradle/caches/9.0.0/transforms/780a90277a6ee2b9b2fdde322afea52d/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.1] /home/olympian/.gradle/caches/9.0.0/transforms/780a90277a6ee2b9b2fdde322afea52d/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.1] /home/olympian/.gradle/caches/9.0.0/transforms/7c150006030d26c9e05754d9301cf09d/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.1] /home/olympian/.gradle/caches/9.0.0/transforms/7c150006030d26c9e05754d9301cf09d/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/498eeeb85b28fb339c4c2ffd7d37fece/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/498eeeb85b28fb339c4c2ffd7d37fece/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/1a485c3731b0c9995c6c137555a1a06f/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/1a485c3731b0c9995c6c137555a1a06f/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/olympian/.gradle/caches/9.0.0/transforms/9071a04c8d4e1d656c3a40408f5dabc3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/olympian/.gradle/caches/9.0.0/transforms/9071a04c8d4e1d656c3a40408f5dabc3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/10382f5ec9ce3bd3e31809b8fe1982a9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/10382f5ec9ce3bd3e31809b8fe1982a9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/eb91d59017eb4d2b07020937d4143f6b/transformed/core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /home/olympian/.gradle/caches/9.0.0/transforms/eb91d59017eb4d2b07020937d4143f6b/transformed/core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/5de0a7eb4332aae23fbfd15c7b4361d6/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/5de0a7eb4332aae23fbfd15c7b4361d6/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.russhwolf:multiplatform-settings-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/b1062ae148f0f6bd06a674ab4a709d15/transformed/multiplatform-settings-debug/AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/b1062ae148f0f6bd06a674ab4a709d15/transformed/multiplatform-settings-debug/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/olympian/StudioProjects/mdk03/android/src/main/AndroidManifest.xml
+provider#org.jetbrains.compose.resources.AndroidContextProvider
+ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:8:9-13:20
+	android:enabled
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:11:13-35
+	android:authorities
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:10:13-84
+	android:exported
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:9:13-82
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:24:9-32:20
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:24:9-32:20
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/9a183eb3d978d52acc45007e60092922/transformed/startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+permission#com.mdk.taskbloom.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+uses-permission#com.mdk.taskbloom.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:30:17-78
+meta-data#com.russhwolf.settings.SettingsInitializer
+ADDED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:30:17-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
