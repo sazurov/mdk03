@@ -1,0 +1,159 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mdk.taskbloom.android"
+4    android:versionCode="5"
+5    android:versionName="1.0.5" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:3:5-77
+11-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:3:22-74
+12
+13    <permission
+13-->[androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+14        android:name="com.mdk.taskbloom.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.mdk.taskbloom.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:4:5-18:19
+20        android:name="com.mdk.taskbloom.android.BloomApp"
+20-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:5:9-58
+21        android:allowBackup="false"
+21-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:6:9-36
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.16.0] /home/olympian/.gradle/caches/9.0.0/transforms/81124dfcde24116e599c79bd2d95104f/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:label="@string/focusbloom"
+25-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:8:9-43
+26        android:supportsRtl="true"
+26-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:7:9-35
+27        android:testOnly="true"
+28        android:theme="@style/AppTheme" >
+28-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:9:9-40
+29        <activity
+29-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:10:9-17:20
+30            android:name="com.mdk.taskbloom.android.MainActivity"
+30-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:11:13-66
+31            android:exported="true" >
+31-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:12:13-36
+32            <intent-filter>
+32-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:13:13-16:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:14:17-69
+33-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:14:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:15:17-77
+35-->/home/olympian/projects/kotlin/mdk03/android/src/main/AndroidManifest.xml:15:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <provider
+39-->[org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:8:9-13:20
+40            android:name="org.jetbrains.compose.resources.AndroidContextProvider"
+40-->[org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:9:13-82
+41            android:authorities="com.mdk.taskbloom.android.resources.AndroidContextProvider"
+41-->[org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:10:13-84
+42            android:enabled="true"
+42-->[org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:11:13-35
+43            android:exported="false" >
+43-->[org.jetbrains.compose.components:components-resources-android:1.8.2] /home/olympian/.gradle/caches/9.0.0/transforms/2d675abbecd928e3289936ec15784eea/transformed/library-release/AndroidManifest.xml:12:13-37
+44        </provider>
+45
+46        <uses-library
+46-->[androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:23:9-25:40
+47            android:name="androidx.window.extensions"
+47-->[androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:24:13-54
+48            android:required="false" />
+48-->[androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:25:13-37
+49        <uses-library
+49-->[androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:26:9-28:40
+50            android:name="androidx.window.sidecar"
+50-->[androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:27:13-51
+51            android:required="false" />
+51-->[androidx.window:window:1.2.0] /home/olympian/.gradle/caches/9.0.0/transforms/ab4017c9dccf8e11c86b130258c3f125/transformed/window-1.2.0/AndroidManifest.xml:28:13-37
+52
+53        <provider
+53-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+54            android:name="androidx.startup.InitializationProvider"
+54-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+55            android:authorities="com.mdk.taskbloom.android.androidx-startup"
+55-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+56            android:exported="false" >
+56-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+57            <meta-data
+57-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+58-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+59                android:value="androidx.startup" />
+59-->[androidx.emoji2:emoji2:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/a4122de67ebd646fe769dadf0f2bc365/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+60            <meta-data
+60-->[androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+61-->[androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:30:17-78
+62                android:value="androidx.startup" />
+62-->[androidx.lifecycle:lifecycle-process:2.9.1] /home/olympian/.gradle/caches/9.0.0/transforms/3a9073a0a5f374f7b4d01d195ff4f831/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:29:13-31:52
+64                android:name="com.russhwolf.settings.SettingsInitializer"
+64-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:30:17-74
+65                android:value="androidx.startup" />
+65-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] /home/olympian/.gradle/caches/9.0.0/transforms/650fcaa285a6827a58dc57e00b6db6a4/transformed/multiplatform-settings-no-arg-debug/AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+67-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+68                android:value="androidx.startup" />
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+69        </provider>
+70
+71        <receiver
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+72            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+72-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+73            android:directBootAware="false"
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+74            android:enabled="true"
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+75            android:exported="true"
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+76            android:permission="android.permission.DUMP" >
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+78                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+78-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+78-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+79            </intent-filter>
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+81                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+84                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+85            </intent-filter>
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+87                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/olympian/.gradle/caches/9.0.0/transforms/b69f84f1a4049d087df879685820ccf2/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+88            </intent-filter>
+89        </receiver>
+90    </application>
+91
+92</manifest>

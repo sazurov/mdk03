@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <string name="add_task">Добавить задачу</string>
+    <string name="all_tasks">Все задачи</string>
+    <string name="date">Дата</string>
+    <string name="description">Описание</string>
+    <string name="enter_date">Введите дату</string>
+    <string name="enter_description">Введите описание задачи</string>
+    <string name="enter_task_name">Введите название задачи</string>
+    <string name="focus_sessions">Сессии фокуса</string>
+    <string name="focusbloom">TaskBloom</string>
+    <string name="schedule">Расписание</string>
+    <string name="statistics">Статистика</string>
+    <string name="task">Задача</string>
+    <string name="task_type">Тип задачи</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

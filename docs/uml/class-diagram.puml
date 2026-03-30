@@ -1,0 +1,73 @@
+@startuml TaskBloom_Classes
+skinparam classAttributeIconSize 0
+top to bottom direction
+skinparam linetype ortho
+
+class Task <<domain>> {
+  +id: Int
+  +name: String
+  +description: String?
+  +type: String
+  +start: LocalDateTime
+  +color: Long
+  +current: String
+  +date: LocalDateTime
+  +focusSessions: Int
+  +currentCycle: Int
+  +completed: Boolean
+  +consumedFocusTime: Long
+  +consumedShortBreakTime: Long
+  +consumedLongBreakTime: Long
+  +inProgressTask: Boolean
+  +active: Boolean
+}
+
+interface TasksRepository <<domain>> {
+  +getTasks(): Flow<List<Task>>
+  +getTask(id: Int): Flow<Task?>
+  +addTask(task: Task)
+  +updateConsumedFocusTime(id: Int, time: Long)
+  +updateTaskCompleted(id: Int, completed: Boolean)
+  ..
+}
+
+class TasksRepositoryImpl <<data>> {
+  -bloomDatabase: BloomDatabase
+}
+
+interface SettingsRepository <<domain>> {
+  +getSessionTime(): Flow<Int?>
+  ..
+}
+
+class SettingsRepositoryImpl <<data>> {
+  -preferenceManager: PreferenceManager
+}
+
+class BloomDatabase <<data>> {
+  +taskQueries: TaskQueries
+}
+
+class TaskProgressViewModel <<presentation>>
+class HomeViewModel <<presentation>>
+class StatisticsViewModel <<presentation>>
+class SettingsViewModel <<presentation>>
+
+TasksRepository <|.. TasksRepositoryImpl
+SettingsRepository <|.. SettingsRepositoryImpl
+TasksRepositoryImpl --> BloomDatabase : uses
+TasksRepositoryImpl ..> Task : maps
+TaskProgressViewModel --> TasksRepository
+TaskProgressViewModel --> SettingsRepository
+HomeViewModel --> TasksRepository
+StatisticsViewModel --> TasksRepository
+StatisticsViewModel --> SettingsRepository
+SettingsViewModel --> SettingsRepository
+
+note right of TasksRepository
+  UI обращается к данным
+  только через интерфейсы
+  репозиториев.
+end note
+
+@enduml

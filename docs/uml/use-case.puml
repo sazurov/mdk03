@@ -1,0 +1,31 @@
+@startuml TaskBloom_UseCase
+skinparam packageStyle rectangle
+left to right direction
+
+actor "Пользователь" as User
+
+rectangle "Мобильное приложение TaskBloom" {
+  usecase "Пройти онбординг\nи указать имя" as UC1
+  usecase "Просмотреть список задач\n(главный экран)" as UC2
+  usecase "Просмотреть задачи\nпо типу / в календаре" as UC3
+  usecase "Создать или изменить задачу" as UC4
+  usecase "Запустить таймер сессии\n(фокус / перерывы)" as UC5
+  usecase "Перейти к следующей фазе\nили сбросить сессию" as UC6
+  usecase "Просмотреть статистику" as UC7
+  usecase "Просмотреть историю выполненных\nзадач по дням" as UC8
+  usecase "Удалить запись из истории" as UC9
+  usecase "Изменить настройки\n(длительности, тема, время)" as UC10
+}
+
+User --> UC1
+User --> UC2
+User --> UC3
+User --> UC4
+User --> UC5
+User --> UC6
+User --> UC7
+User --> UC8
+User --> UC9
+User --> UC10
+
+@enduml

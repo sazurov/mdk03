@@ -1,0 +1,14 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml:2:1-12
+INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml:2:1-12
+	package
+		INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml
+uses-sdk
+INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml
+INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/olympian/projects/kotlin/mdk03/shared/src/androidMain/AndroidManifest.xml

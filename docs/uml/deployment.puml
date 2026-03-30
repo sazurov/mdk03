@@ -1,0 +1,26 @@
+@startuml TaskBloom_Deployment
+skinparam nodeStyle rectangle
+
+node "Мобильное устройство\n(Android)" as phone {
+  artifact "Приложение TaskBloom\n(APK / установленный пакет)" as app
+  artifact "Общий модуль (Kotlin)\nUI, ViewModel, domain, data" as shared
+}
+
+database "SQLite\n(файл БД на устройстве)" as sqlite {
+  artifact "Таблица задач\n(SQLDelight-схема)" as tasksTable
+}
+
+database "Локальные настройки\n(Preferences / DataStore)" as prefs {
+  artifact "Параметры сессий,\nтема, формат времени" as settingsBlob
+}
+
+app -[hidden]- shared
+app --> sqlite : чтение / запись\nчерез SQLDelight
+app --> prefs : настройки\nчерез PreferenceManager
+
+note bottom of phone
+  Внешние серверы и сеть Интернет
+  для учебной версии не требуются.
+end note
+
+@enduml

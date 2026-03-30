@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs>
+    <style type="text/css"><![CDATA[
+      .title { font: 14px "DejaVu Sans", "Arial", sans-serif; font-weight: bold; fill: #111; }
+      .lbl { font: 11px "DejaVu Sans", "Arial", sans-serif; fill: #111; }
+      .small { font: 10px "DejaVu Sans", "Arial", sans-serif; fill: #222; }
+      .box { fill: #f8f9fc; stroke: #335; stroke-width: 1.5; }
+      .uc { fill: #fff; stroke: #246; stroke-width: 1.2; }
+      .line { stroke: #333; stroke-width: 1; fill: none; }
+    ]]></style>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" class="title">803@0<<0 20@80=B>2 8A?>;L7>20=8O</text>
+
+  <!-- Actor -->
+  <circle cx="70" cy="120" r="14" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="70" y1="134" x2="70" y2="175" class="line"/>
+  <line x1="70" y1="148" x2="48" y2="132" class="line"/>
+  <line x1="70" y1="148" x2="92" y2="132" class="line"/>
+  <line x1="70" y1="175" x2="52" y2="205" class="line"/>
+  <line x1="70" y1="175" x2="88" y2="205" class="line"/>
+  <text x="70" y="230" text-anchor="middle" class="lbl">>;L7>20B5;L</text>
+
+  <!-- System boundary -->
+  <rect x="160" y="48" width="530" height="440" class="box" rx="4"/>
+  <text x="425" y="72" text-anchor="middle" class="title">�TaskBloom�</text>
+
+  <!-- Use cases as ellipses -->
+  <ellipse cx="280" cy="120" rx="92" ry="28" class="uc"/>
+  <text x="280" y="115" text-anchor="middle" class="small">=1>@48=3, 8<O</text>
+  <text x="280" y="128" text-anchor="middle" class="small">?>;L7>20B5;O</text>
+
+  <ellipse cx="470" cy="120" rx="100" ry="28" class="uc"/>
+  <text x="470" y="124" text-anchor="middle" class="small">@>A<>B@ A?8A:0 7040G</text>
+
+  <ellipse cx="280" cy="200" rx="88" ry="28" class="uc"/>
+  <text x="280" y="204" text-anchor="middle" class="small">0;5=40@L / B8?K</text>
+
+  <ellipse cx="470" cy="200" rx="90" ry="28" class="uc"/>
+  <text x="470" y="204" text-anchor="middle" class="small">!>740=85 7040G8</text>
+
+  <ellipse cx="375" cy="280" rx="105" ry="30" class="uc"/>
+  <text x="375" y="276" text-anchor="middle" class="small">"09<5@: D>:CA,</text>
+  <text x="375" y="288" text-anchor="middle" class="small">?5@5@K2K, 7025@H5=85</text>
+
+  <ellipse cx="280" cy="360" rx="95" ry="28" class="uc"/>
+  <text x="280" y="356" text-anchor="middle" class="small">!B0B8AB8:0 8</text>
+  <text x="280" y="368" text-anchor="middle" class="small">8AB>@8O ?> 4=O<</text>
+
+  <ellipse cx="490" cy="360" rx="88" ry="28" class="uc"/>
+  <text x="490" y="364" text-anchor="middle" class="small">0AB@>9:8</text>
+
+  <ellipse cx="375" cy="440" rx="85" ry="26" class="uc"/>
+  <text x="375" y="444" text-anchor="middle" class="small">#40;5=85 87 8AB>@88</text>
+
+  <!-- Lines actor to boundary (simplified fans) -->
+  <line x1="100" y1="140" x2="188" y2="120" class="line"/>
+  <line x1="100" y1="155" x2="188" y2="200" class="line"/>
+  <line x1="100" y1="170" x2="188" y2="280" class="line"/>
+  <line x1="100" y1="185" x2="188" y2="360" class="line"/>
+  <line x1="100" y1="200" x2="188" y2="440" class="line"/>
+</svg>

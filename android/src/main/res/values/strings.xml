@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focusbloom">TaskBloom</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="focus_sessions">Сессии фокуса</string>
+    <string name="enter_date">Введите дату</string>
+    <string name="date">Дата</string>
+    <string name="enter_task_name">Введите название задачи</string>
+    <string name="task">Задача</string>
+    <string name="schedule">Расписание</string>
+    <string name="all_tasks">Все задачи</string>
+    <string name="statistics">Статистика</string>
+    <string name="task_type">Тип задачи</string>
+    <string name="description">Описание</string>
+    <string name="enter_description">Введите описание задачи</string>
+</resources>
